@@ -17,8 +17,8 @@
 - Definiere mindestens 10 verschiedene Orte auf der Welt, z.B., "Stadtzentrum", "Waldlichtung", "Berggipfel", usw.
 - Jeder Ort soll folgende Eigenschaften haben: Name, Beschreibung
 - Verknüpfe die Orte miteinander (Kanten im Graph), um die möglichen Bewegungen des Spielers darzustellen.
-
-**Hinweis: Betrachte, dass nicht alle Verknüpfungen bidirektional sein sollen.**
+- Nicht jede Verknüpfung ist bidirektional.
+- Jede Verknüpfung hat ein Gewichtung. Diese Gewichtung entspricht der Anzahl der Schritte, die benötigt werden um diesen Ort zu erreichen.
 
 ## Teil 3: Runden-basierten Modus im Spiel implementieren
 - Der Spieler kann Runden weise entscheiden, was er machen möchte.
