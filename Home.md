@@ -4,5 +4,5 @@ Nur ein kleines Projekt um Programmieren zu Üben.
 
 ### Übungsaufgaben
 
-- [Aufgabe 01: Aufsetzen des Repositories und Konsolenprogramms](aufgabe_01.md)
-- [Aufgabe 02: Spielwelt und Navigation](aufgabe_02.md)
+- [Aufgabe 01: Aufsetzen des Repositories und Konsolenprogramms](Aufgabe 01)
+- [Aufgabe 02: Spielwelt und Navigation](Aufgabe 02)
