@@ -1,3 +1,7 @@
+
+[Home](home) --- [Vorherige Aufgabe: 01](Aufgabe 01) --- [Nächste Aufgabe: 03](Aufgabe 03)
+
+---
 # Aufgabe 02: Navigation in der Spielwelt
 
 ## Teil 1: Spielerklasse erstellen
@@ -30,3 +34,7 @@
 - Implementiere Fehlerprüfungen, um sicherzustellen, dass der Spieler nur gültige Richtungen wählen kann.
 
 Diese Übungsaufgabe legt den Grundstein für die Navigation in der Spielwelt und ermöglicht dir, deine Kenntnisse in der Implementierung von Klassen, Graphen und Benutzerinteraktionen zu vertiefen.
+
+---
+
+[Home](home) --- [Vorherige Aufgabe: 01](Aufgabe 01) --- [Nächste Aufgabe: 03](Aufgabe 03)
