@@ -1,4 +1,4 @@
-[Home](home) --- [Nächste Aufgabe](aufgabe_02.md)
+[Home](home) --- [Nächste Aufgabe](Aufgabe 02.md)
 
 ---
 
@@ -10,4 +10,4 @@
 
 ---
 
-[Home](home) --- [Nächste Aufgabe](aufgabe_02.md)
+[Home](home) --- [Nächste Aufgabe](Aufgabe 02.md)
