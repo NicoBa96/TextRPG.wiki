@@ -1,5 +1,5 @@
 
-[Home](home) --- [Vorherige Aufgabe: 01](Aufgabe 01) --- [Nächste Aufgabe: 03](Aufgabe 03)
+[Home](home) --- [Vorherige Aufgabe: 01](Aufgabe-01) --- [Nächste Aufgabe: 03](Aufgabe-03)
 
 ---
 # Aufgabe 02: Navigation in der Spielwelt
@@ -37,4 +37,4 @@ Diese Übungsaufgabe legt den Grundstein für die Navigation in der Spielwelt un
 
 ---
 
-[Home](home) --- [Vorherige Aufgabe: 01](Aufgabe 01) --- [Nächste Aufgabe: 03](Aufgabe 03)
+[Home](home) --- [Vorherige Aufgabe: 01](Aufgabe-01) --- [Nächste Aufgabe: 03](Aufgabe-03)
