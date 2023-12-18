@@ -27,11 +27,11 @@
 ## Teil 4: Bewegungssystem implementieren
 - Implementiere ein Bewegungssystem, das es dem Spieler ermöglicht, zwischen den benachbarten Orten zu reisen.
 - Gib dem Spieler jede Runde ein Menü, das ihm die verfügbaren Orten zum Reisen anzeigt.
-- Lasse den Spieler seine Wahl treffen und aktualisiere seinen Standort entsprechend. Gebe dann die Beschreibung des Ortes aus.
+- Lasse den Spieler seine Wahl treffen und aktualisiere seinen Standort entsprechend. Gebe dann die Beschreibung des Ortes aus. Rechne ebenfalls die benötigten Schritte dem Spieler an.
 
 ## Hinweise
 - Achte darauf, dass die Spielerklasse und die Weltstruktur sauber und gut strukturiert sind. Benutze Klassen zum Modellieren.
-- Implementiere Fehlerprüfungen, um sicherzustellen, dass der Spieler nur gültige Richtungen wählen kann.
+- Implementiere Fehlerprüfungen, um sicherzustellen, dass der Spieler nur gültige Orte wählen kann.
 
 Diese Übungsaufgabe legt den Grundstein für die Navigation in der Spielwelt und ermöglicht dir, deine Kenntnisse in der Implementierung von Klassen, Graphen und Benutzerinteraktionen zu vertiefen.
 
